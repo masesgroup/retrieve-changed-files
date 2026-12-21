@@ -1670,9 +1670,9 @@
   version "1.13.0"
   resolved "https://registry.yarnpkg.com/@unrs/resolver-binding-win32-x64-msvc/-/resolver-binding-win32-x64-msvc-1.13.0.tgz#46249f4bb36f4c2e8430baa98feab0c890444a7d"
 
-"@vercel/ncc@^0.38.4":
-  version "0.38.4"
-  resolved "https://registry.yarnpkg.com/@vercel/ncc/-/ncc-0.38.4.tgz#e1fb8be9e7ed33bf44c121131d4c6e95f784afac"
+"@vercel/ncc@^0.45.1":
+  version "0.45.1"
+  resolved "https://registry.yarnpkg.com/@vercel/ncc/-/ncc-0.45.1.tgz#8ad37d0db6a8f0b3ec1057b7ab1016f5cd121341"
 
 acorn-jsx@^5.3.2:
   version "5.3.2"
